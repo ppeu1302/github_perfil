@@ -24,3 +24,8 @@
     padding: 8px;
     text-decoration: none;
 }
+
+.erro{
+    color: red;
+    font-weight: bold;
+}
